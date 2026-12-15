@@ -1,0 +1,39 @@
+check,variant,houston,chicago,houston_n,chicago_n,statistic,p_value,note
+"Fisher z, Chicago vs Houston (Total)","raw Pearson r (log), n",0.629771795742153,0.5831284247695813,655.0,793.0,-1.3957017171537291,0.16280433701072716,
+"Fisher z, Chicago vs Houston (Total)","raw Pearson r (log), n_eff",0.629771795742153,0.5831284247695813,276.0,460.0,-0.9652175412120538,0.334435862825484,
+"Fisher z, Chicago vs Houston (Total)","partial r (log, pop density), n",0.5139039369250364,0.4429474854736242,655.0,793.0,-1.7399706017603345,0.08186418018949553,
+"Fisher z, Chicago vs Houston (Total)","partial r (log, pop density), n_eff",0.5139039369250364,0.4429474854736242,276.0,460.0,-1.2022764287720225,0.2292564462176272,
+"Fisher z, Chicago vs Houston (Theft)","raw Pearson r (log), n",0.6187072332252979,0.5744327489680217,655.0,793.0,-1.3001879132758358,0.19353657217058917,
+"Fisher z, Chicago vs Houston (Theft)","raw Pearson r (log), n_eff",0.6187072332252979,0.5744327489680217,284.0,463.0,-0.9088137010377263,0.36344847315123074,
+"Fisher z, Chicago vs Houston (Theft)","partial r (log, pop density), n",0.5031680768828087,0.4338884333835434,655.0,793.0,-1.6782813331853466,0.09329219039786366,
+"Fisher z, Chicago vs Houston (Theft)","partial r (log, pop density), n_eff",0.5031680768828087,0.4338884333835434,284.0,463.0,-1.1721446908381117,0.24113896977443638,
+"Fisher z, Chicago vs Houston (Burglary)","raw Pearson r (log), n",0.5736363809129364,0.38795621232856214,655.0,793.0,-4.60271814317429,4.1701241135860975e-06,
+"Fisher z, Chicago vs Houston (Burglary)","raw Pearson r (log), n_eff",0.5736363809129364,0.38795621232856214,323.0,578.0,-3.491591018489801,0.00048015283991346855,
+"Fisher z, Chicago vs Houston (Burglary)","partial r (log, pop density), n",0.43816251342410883,0.22033539590415177,655.0,793.0,-4.645016603532203,3.4004910543437233e-06,
+"Fisher z, Chicago vs Houston (Burglary)","partial r (log, pop density), n_eff",0.43816251342410883,0.22033539590415177,323.0,578.0,-3.521528340690122,0.0004290668012323577,
+"Fisher z, Chicago vs Houston (MVT)","raw Pearson r (log), n",0.5309895629144421,0.42670543423058854,655.0,793.0,-2.5639420060354317,0.01034908351022519,
+"Fisher z, Chicago vs Houston (MVT)","raw Pearson r (log), n_eff",0.5309895629144421,0.42670543423058854,319.0,496.0,-1.8816292058515043,0.059886377923843215,
+"Fisher z, Chicago vs Houston (MVT)","partial r (log, pop density), n",0.37691153121642496,0.294412706395906,655.0,793.0,-1.757636899065046,0.07880931075977363,
+"Fisher z, Chicago vs Houston (MVT)","partial r (log, pop density), n_eff",0.37691153121642496,0.294412706395906,319.0,496.0,-1.2890495821998555,0.19738084975377246,
+"Moran's I (log, row-standardised queen)",houston,,,,,,,"I(stop density)=0.687, I(crime density)=0.592, approx n_eff=276 of 655"
+"Moran's I (log, row-standardised queen)",chicago,,,,,,,"I(stop density)=0.418, I(crime density)=0.636, approx n_eff=460 of 793"
+Excluding zero-stop tracts (Total),"Pearson r (log), Fisher z",0.5403033128197949,0.5723446478553562,585.0,790.0,0.8490673567445521,0.3958438132109291,
+Excluding zero-stop tracts (Total),Spearman rho,0.5237436043535211,0.5058554670641044,585.0,790.0,,,
+Excluding zero-stop tracts (Theft),"Pearson r (log), Fisher z",0.5289944840965841,0.5662999607924681,585.0,790.0,0.9751375391113323,0.3294920399851555,
+Excluding zero-stop tracts (Theft),Spearman rho,0.5124868151264629,0.509683608497605,585.0,790.0,,,
+Excluding zero-stop tracts (Burglary),"Pearson r (log), Fisher z",0.4821707952079623,0.3833046082737436,585.0,790.0,-2.2293771748759927,0.025788819617428856,
+Excluding zero-stop tracts (Burglary),Spearman rho,0.458225124250506,0.36546688513855496,585.0,790.0,,,
+Excluding zero-stop tracts (MVT),"Pearson r (log), Fisher z",0.43105781133286913,0.41125688881566524,585.0,790.0,-0.4403134995886543,0.659710064711027,
+Excluding zero-stop tracts (MVT),Spearman rho,0.39880123998674755,0.3763371753481654,585.0,790.0,,,
+Zero-stop exclusion + effective n (Total),"Pearson r (log), Fisher z",0.5403033128197949,0.5723446478553562,388.0,496.0,0.6826458890499313,0.49483062967934854,
+Zero-stop exclusion + effective n (Theft),"Pearson r (log), Fisher z",0.5289944840965841,0.5662999607924681,390.0,496.0,0.7853806832107854,0.43223040295642956,
+Zero-stop exclusion + effective n (Burglary),"Pearson r (log), Fisher z",0.4821707952079623,0.3833046082737436,424.0,607.0,-1.9201826956365131,0.0548348265983453,
+Zero-stop exclusion + effective n (MVT),"Pearson r (log), Fisher z",0.43105781133286913,0.41125688881566524,418.0,536.0,-0.3678237497714869,0.7130046588565226,
+Populated tracts only (Total),pop density ≥ 0/km²: decay ratio 0–200 m / 400–800 m,4.55624901607816,5.683774720655363,655.0,793.0,,,"land km² H=1412, C=587; crimes H=85366, C=81184"
+Populated tracts only (Total),pop density ≥ 0/km²: 0–200 m density / area density,2.4649859690274862,1.4589666014132567,655.0,793.0,,,"land km² H=1412, C=587; crimes H=85366, C=81184"
+Populated tracts only (Total),pop density ≥ 500/km²: decay ratio 0–200 m / 400–800 m,4.10547162872335,4.9038999293300565,627.0,787.0,,,"land km² H=1101, C=534; crimes H=80933, C=80407"
+Populated tracts only (Total),pop density ≥ 500/km²: 0–200 m density / area density,2.0888181036520237,1.3443786146338248,627.0,787.0,,,"land km² H=1101, C=534; crimes H=80933, C=80407"
+Populated tracts only (Total),pop density ≥ 1000/km²: decay ratio 0–200 m / 400–800 m,3.9581489908199936,4.338233607371837,579.0,776.0,,,"land km² H=873, C=500; crimes H=75265, C=79052"
+Populated tracts only (Total),pop density ≥ 1000/km²: 0–200 m density / area density,1.9034862032950828,1.299922263827816,579.0,776.0,,,"land km² H=873, C=500; crimes H=75265, C=79052"
+Populated tracts only (Total),pop density ≥ 2000/km²: decay ratio 0–200 m / 400–800 m,3.960423390532374,3.7882994812303665,382.0,740.0,,,"land km² H=412, C=436; crimes H=49607, C=75174"
+Populated tracts only (Total),pop density ≥ 2000/km²: 0–200 m density / area density,1.7106515994016185,1.2575486071291022,382.0,740.0,,,"land km² H=412, C=436; crimes H=49607, C=75174"

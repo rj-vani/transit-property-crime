@@ -1,0 +1,249 @@
+{
+  "houston_crime": {
+    "offense_rows_all": 240696,
+    "property_offense_rows": 93499,
+    "property_incidents": 92407,
+    "dropped_with_violent_offense": 611,
+    "dropped_with_robbery": 98,
+    "incidents_after_hierarchy": 91796,
+    "incidents_multi_subtype": 716,
+    "incidents_multi_location": 0,
+    "missing_coords": 2060,
+    "incidents_with_coords": 89736,
+    "by_category": {
+      "Theft": 66809,
+      "MVT": 11802,
+      "Burglary": 11125
+    },
+    "outside_city_land": 471,
+    "outside_boundary": 458,
+    "on_water_inside_boundary": 13,
+    "analysed_incidents": 89265,
+    "analysed_by_category": {
+      "Theft": 66465,
+      "MVT": 11713,
+      "Burglary": 11087
+    }
+  },
+  "chicago_crime": {
+    "incidents_downloaded": 82209,
+    "duplicate_ids": 0,
+    "duplicate_case_numbers": 0,
+    "missing_coords": 700,
+    "incidents_with_coords": 81509,
+    "recovery_code_incidents": 1428,
+    "burglary_from_vehicle_0760": 3502,
+    "by_category": {
+      "Theft": 58210,
+      "MVT": 17135,
+      "Burglary": 6164
+    },
+    "by_iucr": {
+      "Burglary:0610": 3297,
+      "Burglary:0620": 2316,
+      "Burglary:0630": 316,
+      "Burglary:0650": 235,
+      "MVT:0910": 13234,
+      "MVT:0915": 81,
+      "MVT:0917": 222,
+      "MVT:0918": 48,
+      "MVT:0920": 2094,
+      "MVT:0925": 20,
+      "MVT:0927": 7,
+      "MVT:0928": 1,
+      "MVT:0930": 1383,
+      "MVT:0935": 26,
+      "MVT:0937": 18,
+      "MVT:0938": 1,
+      "Theft:0710": 5877,
+      "Theft:0760": 3502,
+      "Theft:0810": 13822,
+      "Theft:0820": 15359,
+      "Theft:0850": 315,
+      "Theft:0860": 13535,
+      "Theft:0865": 41,
+      "Theft:0870": 1182,
+      "Theft:0880": 216,
+      "Theft:0890": 4354,
+      "Theft:0895": 7
+    },
+    "outside_city_land": 213,
+    "outside_boundary": 206,
+    "on_water_inside_boundary": 7,
+    "analysed_incidents": 81296,
+    "analysed_by_category": {
+      "Theft": 58068,
+      "MVT": 17097,
+      "Burglary": 6131
+    }
+  },
+  "houston_tracts": {
+    "tracts_intersecting_boundary": 1106,
+    "tracts_with_city_land": 1067,
+    "tracts_kept_ge50pct": 655,
+    "tracts_dropped_lt50pct": 412,
+    "tracts_partial_lt99pct": 68,
+    "population_removed_by_areal_weighting": 82665,
+    "land_share_covered_by_kept_tracts": 0.8505,
+    "tracts_missing_population": 0,
+    "tracts_pop_lt100": 3,
+    "land_km2_kept_tracts": 1412.3,
+    "land_km2_city": 1660.6,
+    "population_kept_tracts": 2240714
+  },
+  "houston_stops": {
+    "gtfs_stop_records": 8931,
+    "served_stop_records": 8926,
+    "unserved_stop_records": 5,
+    "non_revenue_stops_removed": [
+      "Dwntwn Line End (No Service)",
+      "Beckford @ Newbrook Layover"
+    ],
+    "rail_platform_records": 80,
+    "rail_stations": 39,
+    "rail_stations_within_2km_buffer": 39,
+    "bus_stops_within_2km_buffer": 8843,
+    "stops_in_city": 8201,
+    "bus_stops_in_city": 8162,
+    "rail_stations_in_city": 39
+  },
+  "chicago_tracts": {
+    "tracts_intersecting_boundary": 874,
+    "tracts_with_city_land": 801,
+    "tracts_kept_ge50pct": 793,
+    "tracts_dropped_lt50pct": 8,
+    "tracts_partial_lt99pct": 2,
+    "population_removed_by_areal_weighting": 1488,
+    "land_share_covered_by_kept_tracts": 0.9958,
+    "tracts_missing_population": 0,
+    "tracts_pop_lt100": 3,
+    "land_km2_kept_tracts": 587.0,
+    "land_km2_city": 589.4,
+    "population_kept_tracts": 2712312
+  },
+  "chicago_stops": {
+    "gtfs_stop_records": 11176,
+    "served_stop_records": 11018,
+    "unserved_stop_records": 0,
+    "non_revenue_stops_removed": [],
+    "rail_platform_records": 295,
+    "rail_stations": 142,
+    "rail_stations_within_2km_buffer": 131,
+    "bus_stops_within_2km_buffer": 10477,
+    "stops_in_city": 10001,
+    "bus_stops_in_city": 9879,
+    "rail_stations_in_city": 122
+  },
+  "houston_hotspots": {
+    "islands": 4,
+    "mean_neighbors": 5.59,
+    "classes": {
+      "Total": {
+        "Not significant": 620,
+        "Hot spot": 35,
+        "min_abs_z_significant": 3.06,
+        "hot_clusters": 3,
+        "permutation_hot": 21,
+        "permutation_agreement": 641
+      },
+      "Theft": {
+        "Not significant": 615,
+        "Hot spot": 40,
+        "min_abs_z_significant": 2.97,
+        "hot_clusters": 4,
+        "permutation_hot": 20,
+        "permutation_agreement": 635
+      },
+      "Burglary": {
+        "Not significant": 615,
+        "Hot spot": 40,
+        "min_abs_z_significant": 2.97,
+        "hot_clusters": 10,
+        "permutation_hot": 15,
+        "permutation_agreement": 630
+      },
+      "MVT": {
+        "Not significant": 620,
+        "Hot spot": 35,
+        "min_abs_z_significant": 3.06,
+        "hot_clusters": 6,
+        "permutation_hot": 16,
+        "permutation_agreement": 636
+      }
+    }
+  },
+  "houston_morans_I_log": {
+    "stop_density": {
+      "I": 0.687,
+      "p_sim": 0.001
+    },
+    "density_Total": {
+      "I": 0.592,
+      "p_sim": 0.001
+    }
+  },
+  "houston_analysis": {
+    "tracts": 655,
+    "stops_in_tracts": 7834,
+    "crimes_in_tracts": 85366,
+    "crimes_outside_kept_tracts": 3899,
+    "stops_outside_kept_tracts": 367
+  },
+  "chicago_hotspots": {
+    "islands": 0,
+    "mean_neighbors": 6.45,
+    "classes": {
+      "Total": {
+        "Not significant": 753,
+        "Hot spot": 40,
+        "min_abs_z_significant": 3.03,
+        "hot_clusters": 4,
+        "permutation_hot": 27,
+        "permutation_agreement": 780
+      },
+      "Theft": {
+        "Not significant": 752,
+        "Hot spot": 41,
+        "min_abs_z_significant": 3.05,
+        "hot_clusters": 4,
+        "permutation_hot": 27,
+        "permutation_agreement": 779
+      },
+      "Burglary": {
+        "Not significant": 733,
+        "Hot spot": 59,
+        "Cold spot": 1,
+        "min_abs_z_significant": 2.96,
+        "hot_clusters": 5,
+        "permutation_hot": 38,
+        "permutation_agreement": 772
+      },
+      "MVT": {
+        "Not significant": 706,
+        "Hot spot": 79,
+        "Cold spot": 8,
+        "min_abs_z_significant": 2.8,
+        "hot_clusters": 8,
+        "permutation_hot": 68,
+        "permutation_agreement": 768
+      }
+    }
+  },
+  "chicago_morans_I_log": {
+    "stop_density": {
+      "I": 0.418,
+      "p_sim": 0.001
+    },
+    "density_Total": {
+      "I": 0.636,
+      "p_sim": 0.001
+    }
+  },
+  "chicago_analysis": {
+    "tracts": 793,
+    "stops_in_tracts": 9999,
+    "crimes_in_tracts": 81184,
+    "crimes_outside_kept_tracts": 112,
+    "stops_outside_kept_tracts": 2
+  }
+}

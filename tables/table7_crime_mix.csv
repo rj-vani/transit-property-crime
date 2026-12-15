@@ -1,0 +1,17 @@
+city,band,measure,value,n,note
+houston,All,Burglary at residential premises (share),0.5559664471904032,11087,"Houston premise 'RESIDENCE, HOME (INCLUDES APARTMENT)'; Chicago RESIDENCE*, APARTMENT, CHA *, DRIVEWAY - RESIDENTIAL"
+houston,All,Theft that is vehicle-related (share),0.4742345595426164,66465,Houston NIBRS 23F+23G (incl. parts); Chicago IUCR 0710+0760 (no separate parts code)
+houston,0–200 m,Burglary at residential premises (share),0.5036148284879249,6501,"Houston premise 'RESIDENCE, HOME (INCLUDES APARTMENT)'; Chicago RESIDENCE*, APARTMENT, CHA *, DRIVEWAY - RESIDENTIAL"
+houston,0–200 m,Theft that is vehicle-related (share),0.4327039154499692,43903,Houston NIBRS 23F+23G (incl. parts); Chicago IUCR 0710+0760 (no separate parts code)
+houston,200–400 m,Burglary at residential premises (share),0.6753623188405797,2415,"Houston premise 'RESIDENCE, HOME (INCLUDES APARTMENT)'; Chicago RESIDENCE*, APARTMENT, CHA *, DRIVEWAY - RESIDENTIAL"
+houston,200–400 m,Theft that is vehicle-related (share),0.5457389245857288,11828,Houston NIBRS 23F+23G (incl. parts); Chicago IUCR 0710+0760 (no separate parts code)
+houston,400–800 m,Burglary at residential premises (share),0.6107913669064748,1390,"Houston premise 'RESIDENCE, HOME (INCLUDES APARTMENT)'; Chicago RESIDENCE*, APARTMENT, CHA *, DRIVEWAY - RESIDENTIAL"
+houston,400–800 m,Theft that is vehicle-related (share),0.6217709179528839,6155,Houston NIBRS 23F+23G (incl. parts); Chicago IUCR 0710+0760 (no separate parts code)
+chicago,All,Burglary at residential premises (share),0.6742782580329473,6131,"Houston premise 'RESIDENCE, HOME (INCLUDES APARTMENT)'; Chicago RESIDENCE*, APARTMENT, CHA *, DRIVEWAY - RESIDENTIAL"
+chicago,All,Theft that is vehicle-related (share),0.16110422263553076,58068,Houston NIBRS 23F+23G (incl. parts); Chicago IUCR 0710+0760 (no separate parts code)
+chicago,0–200 m,Burglary at residential premises (share),0.6222269624573379,4688,"Houston premise 'RESIDENCE, HOME (INCLUDES APARTMENT)'; Chicago RESIDENCE*, APARTMENT, CHA *, DRIVEWAY - RESIDENTIAL"
+chicago,0–200 m,Theft that is vehicle-related (share),0.14213679902105575,47398,Houston NIBRS 23F+23G (incl. parts); Chicago IUCR 0710+0760 (no separate parts code)
+chicago,200–400 m,Burglary at residential premises (share),0.8586601307189542,1224,"Houston premise 'RESIDENCE, HOME (INCLUDES APARTMENT)'; Chicago RESIDENCE*, APARTMENT, CHA *, DRIVEWAY - RESIDENTIAL"
+chicago,200–400 m,Theft that is vehicle-related (share),0.24751271280123813,9046,Houston NIBRS 23F+23G (incl. parts); Chicago IUCR 0710+0760 (no separate parts code)
+chicago,400–800 m,Burglary at residential premises (share),0.8059701492537313,201,"Houston premise 'RESIDENCE, HOME (INCLUDES APARTMENT)'; Chicago RESIDENCE*, APARTMENT, CHA *, DRIVEWAY - RESIDENTIAL"
+chicago,400–800 m,Theft that is vehicle-related (share),0.24962962962962962,1350,Houston NIBRS 23F+23G (incl. parts); Chicago IUCR 0710+0760 (no separate parts code)

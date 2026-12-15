@@ -40,4 +40,4 @@ Select a CSV to browse the data on GitHub.
 
 ## Research team
 
-Bingqian Chen, Jacob Flores, Brodde Stanford, Austin Chen, Zachary Woods and Aarjav Vani
+Aarjav Vani, Bingqian Chen, Jacob Flores, Brodde Stanford, Austin Chen and Zachary Woods
